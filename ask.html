@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ask a Question | Graphic Era News</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER + NAVIGATION (same on every page, requirement 14) ===== -->
+  <header>
+    <div class="container header-flex">
+      <a href="index.html" class="logo">Graphic Era <span>News</span></a>
+      <nav>
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="notices.html">Notices</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="archive.html">Archive</a></li>
+        <li><a href="ask.html" class="active">Ask a Question</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Way back to home page (requirement 19) -->
+  <div class="breadcrumb">
+    <div class="container"><a href="index.html">&larr; Back to News Home</a></div>
+  </div>
+
+  <!-- ===== MAIN CONTENT OF THIS PAGE ===== -->
+  <main class="container">
+
+    <h1 class="page-title">Ask a Question About a Notice</h1>
+    <p class="page-intro">Fill in the form below. Fields marked * are required.</p>
+
+    <!-- Question form (requirement 12) + checks in script.js (requirement 13) -->
+    <div class="form-box">
+      <form id="questionForm" onsubmit="validateForm(event)" novalidate>
+
+        <div class="form-group">
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" placeholder="e.g. Om Kumar">
+          <span class="error" id="nameError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" placeholder="e.g. om@college.edu">
+          <span class="error" id="emailError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="notice">Which notice? *</label>
+          <select id="notice">
+            <option value="">-- Select a notice --</option>
+            <option>Last Date for Exam Fee Payment</option>
+            <option>Classes Suspended on 16 December</option>
+            <option>Internal Assessment Marks Uploaded</option>
+            <option>Admit Card Distribution</option>
+            <option>Merit Scholarship Applications</option>
+            <option>Other</option>
+          </select>
+          <span class="error" id="noticeError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="question">Your Question *</label>
+          <textarea id="question" rows="5" placeholder="Type your question here..."></textarea>
+          <span class="error" id="questionError"></span>
+        </div>
+
+        <button type="submit" class="btn">Submit Question</button>
+
+        <div class="success" id="successMsg">
+          &#10004; Thank you! Your question has been submitted. The department will reply by email.
+        </div>
+      </form>
+    </div>
+
+  </main>
+
+  <!-- ===== FOOTER (requirement 20) ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Graphic Era (Deemed to be University)</h3>
+          <p>566/6, Bell Road, Clement Town, Dehradun, Uttarakhand - 248002</p>
+        </div>
+        <div>
+          <h3>Notice Board</h3>
+          <p>Main Notice Board: Ground Floor, Admin Block<br>
+             Updated every working day by 10:00 AM</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>Email: <a href="mailto:notices@geu.ac.in">notices@geu.ac.in</a></p>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 Graphic Era (Deemed to be University). All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

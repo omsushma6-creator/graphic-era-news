@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notices | Graphic Era News</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER + NAVIGATION (same on every page, requirement 14) ===== -->
+  <header>
+    <div class="container header-flex">
+      <a href="index.html" class="logo">Graphic Era <span>News</span></a>
+      <nav>
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="notices.html" class="active">Notices</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="archive.html">Archive</a></li>
+        <li><a href="ask.html">Ask a Question</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Way back to home page (requirement 19) -->
+  <div class="breadcrumb">
+    <div class="container"><a href="index.html">&larr; Back to News Home</a></div>
+  </div>
+
+  <!-- ===== MAIN CONTENT OF THIS PAGE ===== -->
+  <main class="container">
+
+    <h1 class="page-title">Notice Board</h1>
+    <p class="page-intro">Academic and administrative updates. Use the buttons to filter by category.</p>
+
+    <!-- Filter buttons (requirement 11) -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all" onclick="filterNotices('all')">All</button>
+      <button class="filter-btn" data-filter="academic" onclick="filterNotices('academic')">Academic</button>
+      <button class="filter-btn" data-filter="exam" onclick="filterNotices('exam')">Examination</button>
+      <button class="filter-btn" data-filter="admin" onclick="filterNotices('admin')">Administrative</button>
+      <button class="filter-btn" data-filter="scholarship" onclick="filterNotices('scholarship')">Scholarship</button>
+    </div>
+
+    <!-- Notices: each shows date published (16) and department (18) -->
+    <section id="noticeList">
+      <div class="notice is-urgent" data-category="exam">
+        <span class="tag urgent">URGENT &bull; Examination</span>
+        <h3>Last Date for Exam Fee Payment</h3>
+        <p class="meta">Published on: <strong>15 Dec 2026</strong> &bull; Department: <strong>Examination Cell</strong></p>
+        <p>Students must pay the semester exam fee by 18 December 2026. Late fee of &#8377;500 will apply after this date.</p>
+      </div>
+
+      <div class="notice is-urgent" data-category="admin">
+        <span class="tag urgent">URGENT &bull; Administrative</span>
+        <h3>Classes Suspended on 16 December</h3>
+        <p class="meta">Published on: <strong>14 Dec 2026</strong> &bull; Department: <strong>Principal's Office</strong></p>
+        <p>All classes are suspended on 16 December 2026 due to the Annual Convocation.</p>
+      </div>
+
+      <div class="notice" data-category="academic">
+        <span class="tag">Academic</span>
+        <h3>Internal Assessment Marks Uploaded</h3>
+        <p class="meta">Published on: <strong>13 Dec 2026</strong> &bull; Department: <strong>Academic Section</strong></p>
+        <p>Internal marks for all branches are uploaded on the student portal. Report errors to your class coordinator by 17 December.</p>
+      </div>
+
+      <div class="notice" data-category="exam">
+        <span class="tag">Examination</span>
+        <h3>Admit Card Distribution</h3>
+        <p class="meta">Published on: <strong>12 Dec 2026</strong> &bull; Department: <strong>Examination Cell</strong></p>
+        <p>Admit cards will be given in department offices from 17 December, 10 AM to 4 PM.</p>
+      </div>
+
+      <div class="notice" data-category="scholarship">
+        <span class="tag">Scholarship</span>
+        <h3>Merit Scholarship Applications</h3>
+        <p class="meta">Published on: <strong>11 Dec 2026</strong> &bull; Department: <strong>Accounts Department</strong></p>
+        <p>Students with CGPA above 8.5 can apply for the merit scholarship. Submit forms at the Accounts office by 20 December.</p>
+      </div>
+
+      <div class="notice" data-category="admin">
+        <span class="tag">Administrative</span>
+        <h3>New ID Cards for 1st Year Students</h3>
+        <p class="meta">Published on: <strong>09 Dec 2026</strong> &bull; Department: <strong>Administration Office</strong></p>
+        <p>First-year students can collect their new ID cards from the Admin Block, Window 3.</p>
+      </div>
+
+      <div class="notice" data-category="academic">
+        <span class="tag">Academic</span>
+        <h3>Extra Classes for Mathematics-I</h3>
+        <p class="meta">Published on: <strong>07 Dec 2026</strong> &bull; Department: <strong>Dept. of Mathematics</strong></p>
+        <p>Extra classes for Mathematics-I will be held every Saturday at 10 AM in Room 204.</p>
+      </div>
+    </section>
+
+    <p>Have a doubt about a notice? <a href="ask.html">Ask a question</a>.</p>
+
+  </main>
+
+  <!-- ===== FOOTER (requirement 20) ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Graphic Era (Deemed to be University)</h3>
+          <p>566/6, Bell Road, Clement Town, Dehradun, Uttarakhand - 248002</p>
+        </div>
+        <div>
+          <h3>Notice Board</h3>
+          <p>Main Notice Board: Ground Floor, Admin Block<br>
+             Updated every working day by 10:00 AM</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>Email: <a href="mailto:notices@geu.ac.in">notices@geu.ac.in</a></p>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 Graphic Era (Deemed to be University). All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
